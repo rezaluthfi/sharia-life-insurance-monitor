@@ -24,7 +24,7 @@ Brief singkat tentang pasar asuransi jiwa syariah di Indonesia, Januari 2024 sam
 
 1. **Pangsa syariah turun.** Premi konvensional tumbuh lagi, kontribusi syariah tidak.
 2. **Dua bulan besar menjelaskan sebagian besar penurunan.** Desember 2024 (Rp5,3 triliun) dan Januari 2025 (Rp3,4 triliun) tidak terulang. Tanpa Januari, syariah turun 4,3% di 2026, sedangkan konvensional tumbuh 10,4%.
-3. **Dana yang ditarik sebelum jatuh tempo berkurang.** Penarikan sebelum dan saat jatuh tempo, kalau digabung, turun 29%. Keduanya bergerak berlawanan arah, jadi sebagian bisa berasal dari perubahan cara pelaporan.
+3. **Dana yang ditarik sebelum jatuh tempo berkurang.** Penarikan sebelum dan saat jatuh tempo, kalau digabung, turun 29%, dari Rp10,6 triliun ke Rp7,5 triliun. Keduanya bergerak berlawanan arah, jadi sebagian bisa berasal dari perubahan cara pelaporan.
 4. **Laba membaik, total hasilnya tidak.** Pendapatan komprehensif lain -Rp1.283 miliar membuatnya jadi rugi.
 
 ![Kontribusi per bulan](images/monthly.id.png)

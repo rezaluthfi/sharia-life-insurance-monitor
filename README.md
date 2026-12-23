@@ -24,7 +24,7 @@ A short market brief on sharia life insurance in Indonesia, January 2024 to Sept
 
 1. **Sharia is losing share.** Conventional life premiums are growing again, sharia contributions are not.
 2. **Two large months explain most of the drop.** December 2024 (Rp5.3 tn) and January 2025 (Rp3.4 tn) were not repeated. Without January, sharia fell 4.3% in 2026 while conventional grew 10.4%.
-3. **Less money leaves before maturity.** Withdrawals before and at maturity together fell 29%. The two lines moved in opposite directions, so part of this could be a change in reporting.
+3. **Less money leaves before maturity.** Withdrawals before and at maturity together fell 29%, from Rp10.6 tn to Rp7.5 tn. The two lines moved in opposite directions, so part of this could be a change in reporting.
 4. **Profit improved, the total result did not.** Other comprehensive income of -Rp1,283 bn turned it into a loss.
 
 ![Contributions per month](images/monthly.png)
